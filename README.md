@@ -1,0 +1,301 @@
+# مكتبة couchbase للغة APL
+
+مكتبة acouchbase للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `acouchbase`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل couchbase
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد acouchbase
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `acouchbase`، فلازم تكون متسطبة:
+
+```
+pip install couchbase
+```
+
+## الكلمات اللي بتضيفها
+
+**271 عنصراً عربياً** (الدوال: 242، الثوابت: 29).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `اكاوتشباس_بوكيت_اسينك_بوكيت` | `acouchbase.bucket.AsyncBucket` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_أغلق` | `acouchbase.bucket.AsyncBucket.close` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_افتراضي_سكوب` | `acouchbase.bucket.AsyncBucket.default_scope` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_افتراضي_كوليكتيون` | `acouchbase.bucket.AsyncBucket.default_collection` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_بينج` | `acouchbase.bucket.AsyncBucket.ping` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_سكوب` | `acouchbase.bucket.AsyncBucket.scope` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_عرض_كويري` | `acouchbase.bucket.AsyncBucket.view_query` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_عرض_ينديكسيس` | `acouchbase.bucket.AsyncBucket.view_indexes` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_عند_كونيكت` | `acouchbase.bucket.AsyncBucket.on_connect` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_كوليكتيون` | `acouchbase.bucket.AsyncBucket.collection` | دالة |
+| `اكاوتشباس_بوكيت_اسينك_بوكيت_كوليكتيونس` | `acouchbase.bucket.AsyncBucket.collections` | دالة |
+| `اكاوتشباس_بيناري_كوليكتيون_بيناري_كوليكتيون` | `acouchbase.binary_collection.BinaryCollection` | دالة |
+| `اكاوتشباس_بيناري_كوليكتيون_بيناري_كوليكتيون_ألحق` | `acouchbase.binary_collection.BinaryCollection.append` | دالة |
+| `اكاوتشباس_بيناري_كوليكتيون_بيناري_كوليكتيون_بريبيند` | `acouchbase.binary_collection.BinaryCollection.prepend` | دالة |
+| `اكاوتشباس_بيناري_كوليكتيون_بيناري_كوليكتيون_ديكريمينت` | `acouchbase.binary_collection.BinaryCollection.decrement` | دالة |
+| `اكاوتشباس_بيناري_كوليكتيون_بيناري_كوليكتيون_ينكريمينت` | `acouchbase.binary_collection.BinaryCollection.increment` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_ترانساكتيونس` | `acouchbase.transactions.transactions.Transactions` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_ترانساكتيونس_أغلق` | `acouchbase.transactions.transactions.Transactions.close` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_ترانساكتيونس_شغّل` | `acouchbase.transactions.transactions.Transactions.run` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست` | `acouchbase.transactions.transactions.AttemptContext` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_أدرج` | `acouchbase.transactions.transactions.AttemptContext.insert` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_احذف` | `acouchbase.transactions.transactions.AttemptContext.remove` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_جلب` | `acouchbase.transactions.transactions.AttemptContext.get` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_جلب_ريبليكا_فروم_بريفيريد_سيرفير_جمّع` | `acouchbase.transactions.transactions.AttemptContext.get_replica_from_preferred_server_group` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_جلب_مولتي` | `acouchbase.transactions.transactions.AttemptContext.get_multi` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_جلب_مولتي_ريبليكاس_فروم_بريفيريد_سيرفير_جمّع` | `acouchbase.transactions.transactions.AttemptContext.get_multi_replicas_from_preferred_server_group` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_ريبلاك` | `acouchbase.transactions.transactions.AttemptContext.replace` | دالة |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_محاولة_كونتيكست_كويري` | `acouchbase.transactions.transactions.AttemptContext.query` | دالة |
+| `اكاوتشباس_جلب_يفينت_لوب` | `acouchbase.get_event_loop` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط` | `acouchbase.datastructures.CouchbaseSet` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_أضف` | `acouchbase.datastructures.CouchbaseSet.add` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_احذف` | `acouchbase.datastructures.CouchbaseSet.remove` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_امسح` | `acouchbase.datastructures.CouchbaseSet.clear` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_حجم` | `acouchbase.datastructures.CouchbaseSet.size` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_قيم` | `acouchbase.datastructures.CouchbaseSet.values` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_ضبط_يحتوي` | `acouchbase.datastructures.CouchbaseSet.contains` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق` | `acouchbase.datastructures.CouchbaseMap` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_أضف` | `acouchbase.datastructures.CouchbaseMap.add` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_احذف` | `acouchbase.datastructures.CouchbaseMap.remove` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_امسح` | `acouchbase.datastructures.CouchbaseMap.clear` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_جلب` | `acouchbase.datastructures.CouchbaseMap.get` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_جلب_كل` | `acouchbase.datastructures.CouchbaseMap.get_all` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_حجم` | `acouchbase.datastructures.CouchbaseMap.size` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_عناصر` | `acouchbase.datastructures.CouchbaseMap.items` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_قيم` | `acouchbase.datastructures.CouchbaseMap.values` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_مفاتيح` | `acouchbase.datastructures.CouchbaseMap.keys` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_طبّق_يكسيستس` | `acouchbase.datastructures.CouchbaseMap.exists` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة` | `acouchbase.datastructures.CouchbaseList` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_ألحق` | `acouchbase.datastructures.CouchbaseList.append` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_احذف_عند` | `acouchbase.datastructures.CouchbaseList.remove_at` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_امسح` | `acouchbase.datastructures.CouchbaseList.clear` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_بريبيند` | `acouchbase.datastructures.CouchbaseList.prepend` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_جلب_عند` | `acouchbase.datastructures.CouchbaseList.get_at` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_جلب_كل` | `acouchbase.datastructures.CouchbaseList.get_all` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_حجم` | `acouchbase.datastructures.CouchbaseList.size` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_ضبط_عند` | `acouchbase.datastructures.CouchbaseList.set_at` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_قائمة_فهرس_من` | `acouchbase.datastructures.CouchbaseList.index_of` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_كويوي` | `acouchbase.datastructures.CouchbaseQueue` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_كويوي_اسحب` | `acouchbase.datastructures.CouchbaseQueue.pop` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_كويوي_امسح` | `acouchbase.datastructures.CouchbaseQueue.clear` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_كويوي_بوش` | `acouchbase.datastructures.CouchbaseQueue.push` | دالة |
+| `اكاوتشباس_داتاستروكتوريس_كاوتشباس_كويوي_حجم` | `acouchbase.datastructures.CouchbaseQueue.size` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب` | `acouchbase.scope.AsyncScope` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_افتراضي_اسم` | `acouchbase.scope.AsyncScope.default_name` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_اناليتيكس_كويري` | `acouchbase.scope.AsyncScope.analytics_query` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_سيرتش` | `acouchbase.scope.AsyncScope.search` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_سيرتش_كويري` | `acouchbase.scope.AsyncScope.search_query` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_سيرتش_ينديكسيس` | `acouchbase.scope.AsyncScope.search_indexes` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_كوليكتيون` | `acouchbase.scope.AsyncScope.collection` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_كويري` | `acouchbase.scope.AsyncScope.query` | دالة |
+| `اكاوتشباس_سكوب_اسينك_سكوب_يفينتينج_فونكتيونس` | `acouchbase.scope.AsyncScope.eventing_functions` | دالة |
+| `اكاوتشباس_كاوتشباس_لوب_فاكتوري` | `acouchbase.couchbase_loop_factory` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير` | `acouchbase.cluster.AsyncCluster` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_أغلق` | `acouchbase.cluster.AsyncCluster.close` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_اناليتيكس_كويري` | `acouchbase.cluster.AsyncCluster.analytics_query` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_اناليتيكس_ينديكسيس` | `acouchbase.cluster.AsyncCluster.analytics_indexes` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_انتظار_ونتيل_ريدي` | `acouchbase.cluster.AsyncCluster.wait_until_ready` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_بوكيت` | `acouchbase.cluster.AsyncCluster.bucket` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_بوكيتس` | `acouchbase.cluster.AsyncCluster.buckets` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_بينج` | `acouchbase.cluster.AsyncCluster.ping` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_دياجنوستيكس` | `acouchbase.cluster.AsyncCluster.diagnostics` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_سيرتش` | `acouchbase.cluster.AsyncCluster.search` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_سيرتش_كويري` | `acouchbase.cluster.AsyncCluster.search_query` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_سيرتش_ينديكسيس` | `acouchbase.cluster.AsyncCluster.search_indexes` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_ضبط_اوثينتيكاتور` | `acouchbase.cluster.AsyncCluster.set_authenticator` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_عند_كونيكت` | `acouchbase.cluster.AsyncCluster.on_connect` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_كلوستير_معلومات` | `acouchbase.cluster.AsyncCluster.cluster_info` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_كونيكت` | `acouchbase.cluster.AsyncCluster.connect` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_كويري` | `acouchbase.cluster.AsyncCluster.query` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_كويري_ينديكسيس` | `acouchbase.cluster.AsyncCluster.query_indexes` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_وسيرس` | `acouchbase.cluster.AsyncCluster.users` | دالة |
+| `اكاوتشباس_كلوستير_اسينك_كلوستير_يفينتينج_فونكتيونس` | `acouchbase.cluster.AsyncCluster.eventing_functions` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون` | `acouchbase.collection.AsyncCollection` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_أدرج` | `acouchbase.collection.AsyncCollection.insert` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_احذف` | `acouchbase.collection.AsyncCollection.remove` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_افتراضي_اسم` | `acouchbase.collection.AsyncCollection.default_name` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_بيناري` | `acouchbase.collection.AsyncCollection.binary` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_تاوتش` | `acouchbase.collection.AsyncCollection.touch` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب` | `acouchbase.collection.AsyncCollection.get` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب_أي_ريبليكا` | `acouchbase.collection.AsyncCollection.get_any_replica` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب_اند_تاوتش` | `acouchbase.collection.AsyncCollection.get_and_touch` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب_اند_قفل` | `acouchbase.collection.AsyncCollection.get_and_lock` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب_ريبليكا` | `acouchbase.collection.AsyncCollection.get_replica` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_جلب_كل_ريبليكاس` | `acouchbase.collection.AsyncCollection.get_all_replicas` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_ريبلاك` | `acouchbase.collection.AsyncCollection.replace` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_سكان` | `acouchbase.collection.AsyncCollection.scan` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_كاوتشباس_ضبط` | `acouchbase.collection.AsyncCollection.couchbase_set` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_كاوتشباس_طبّق` | `acouchbase.collection.AsyncCollection.couchbase_map` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_كاوتشباس_قائمة` | `acouchbase.collection.AsyncCollection.couchbase_list` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_كاوتشباس_كويوي` | `acouchbase.collection.AsyncCollection.couchbase_queue` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_كويري_ينديكسيس` | `acouchbase.collection.AsyncCollection.query_indexes` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_لوكوب_ين` | `acouchbase.collection.AsyncCollection.lookup_in` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_لوكوب_ين_أي_ريبليكا` | `acouchbase.collection.AsyncCollection.lookup_in_any_replica` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_لوكوب_ين_كل_ريبليكاس` | `acouchbase.collection.AsyncCollection.lookup_in_all_replicas` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_موتات_ين` | `acouchbase.collection.AsyncCollection.mutate_in` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_وبسيرت` | `acouchbase.collection.AsyncCollection.upsert` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_ونلوك` | `acouchbase.collection.AsyncCollection.unlock` | دالة |
+| `اكاوتشباس_كوليكتيون_اسينك_كوليكتيون_يكسيستس` | `acouchbase.collection.AsyncCollection.exists` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير` | `acouchbase.management.analytics.AnalyticsIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_أسقط_داتاسيت` | `acouchbase.management.analytics.AnalyticsIndexManager.drop_dataset` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_أسقط_داتافيرس` | `acouchbase.management.analytics.AnalyticsIndexManager.drop_dataverse` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_أسقط_فهرس` | `acouchbase.management.analytics.AnalyticsIndexManager.drop_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_أسقط_لينك` | `acouchbase.management.analytics.AnalyticsIndexManager.drop_link` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_إنشاء_داتاسيت` | `acouchbase.management.analytics.AnalyticsIndexManager.create_dataset` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_إنشاء_داتافيرس` | `acouchbase.management.analytics.AnalyticsIndexManager.create_dataverse` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_إنشاء_فهرس` | `acouchbase.management.analytics.AnalyticsIndexManager.create_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_إنشاء_لينك` | `acouchbase.management.analytics.AnalyticsIndexManager.create_link` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_جلب_بيندينج_موتاتيونس` | `acouchbase.management.analytics.AnalyticsIndexManager.get_pending_mutations` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_جلب_كل_داتاسيتس` | `acouchbase.management.analytics.AnalyticsIndexManager.get_all_datasets` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_جلب_كل_ينديكسيس` | `acouchbase.management.analytics.AnalyticsIndexManager.get_all_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_جلب_لينكس` | `acouchbase.management.analytics.AnalyticsIndexManager.get_links` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_ديسكونيكت_لينك` | `acouchbase.management.analytics.AnalyticsIndexManager.disconnect_link` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_ريبلاك_لينك` | `acouchbase.management.analytics.AnalyticsIndexManager.replace_link` | دالة |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_اناليتيكس_فهرس_ماناجير_كونيكت_لينك` | `acouchbase.management.analytics.AnalyticsIndexManager.connect_link` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير` | `acouchbase.management.buckets.BucketManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_أسقط_بوكيت` | `acouchbase.management.buckets.BucketManager.drop_bucket` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_إنشاء_بوكيت` | `acouchbase.management.buckets.BucketManager.create_bucket` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_بوكيت_ديسكريب` | `acouchbase.management.buckets.BucketManager.bucket_describe` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_جلب_بوكيت` | `acouchbase.management.buckets.BucketManager.get_bucket` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_جلب_كل_بوكيتس` | `acouchbase.management.buckets.BucketManager.get_all_buckets` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_حدّث_بوكيت` | `acouchbase.management.buckets.BucketManager.update_bucket` | دالة |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_بوكيت_ماناجير_فلوش_بوكيت` | `acouchbase.management.buckets.BucketManager.flush_bucket` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير` | `acouchbase.management.search.ScopeSearchIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_أسقط_فهرس` | `acouchbase.management.search.ScopeSearchIndexManager.drop_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_الو_كويرينج` | `acouchbase.management.search.ScopeSearchIndexManager.allow_querying` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_اناليز_دوكومينت` | `acouchbase.management.search.ScopeSearchIndexManager.analyze_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_باوس_ينجيست` | `acouchbase.management.search.ScopeSearchIndexManager.pause_ingest` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_جلب_فهرس` | `acouchbase.management.search.ScopeSearchIndexManager.get_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_جلب_فهرس_إحصاءات` | `acouchbase.management.search.ScopeSearchIndexManager.get_index_stats` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_جلب_كل_فهرس_إحصاءات` | `acouchbase.management.search.ScopeSearchIndexManager.get_all_index_stats` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_جلب_كل_ينديكسيس` | `acouchbase.management.search.ScopeSearchIndexManager.get_all_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_جلب_ينديكسيد_دوكومينتس_عدد` | `acouchbase.management.search.ScopeSearchIndexManager.get_indexed_documents_count` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_ديسالو_كويرينج` | `acouchbase.management.search.ScopeSearchIndexManager.disallow_querying` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_ريسوم_ينجيست` | `acouchbase.management.search.ScopeSearchIndexManager.resume_ingest` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_فريز_بلان` | `acouchbase.management.search.ScopeSearchIndexManager.freeze_plan` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_وبسيرت_فهرس` | `acouchbase.management.search.ScopeSearchIndexManager.upsert_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سكوب_سيرتش_فهرس_ماناجير_ونفريز_بلان` | `acouchbase.management.search.ScopeSearchIndexManager.unfreeze_plan` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير` | `acouchbase.management.search.SearchIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_أسقط_فهرس` | `acouchbase.management.search.SearchIndexManager.drop_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_الو_كويرينج` | `acouchbase.management.search.SearchIndexManager.allow_querying` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_اناليز_دوكومينت` | `acouchbase.management.search.SearchIndexManager.analyze_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_باوس_ينجيست` | `acouchbase.management.search.SearchIndexManager.pause_ingest` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_جلب_فهرس` | `acouchbase.management.search.SearchIndexManager.get_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_جلب_فهرس_إحصاءات` | `acouchbase.management.search.SearchIndexManager.get_index_stats` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_جلب_كل_فهرس_إحصاءات` | `acouchbase.management.search.SearchIndexManager.get_all_index_stats` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_جلب_كل_ينديكسيس` | `acouchbase.management.search.SearchIndexManager.get_all_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_جلب_ينديكسيد_دوكومينتس_عدد` | `acouchbase.management.search.SearchIndexManager.get_indexed_documents_count` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_ديسالو_كويرينج` | `acouchbase.management.search.SearchIndexManager.disallow_querying` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_ريسوم_ينجيست` | `acouchbase.management.search.SearchIndexManager.resume_ingest` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_فريز_بلان` | `acouchbase.management.search.SearchIndexManager.freeze_plan` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_وبسيرت_فهرس` | `acouchbase.management.search.SearchIndexManager.upsert_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_سيرتش_سيرتش_فهرس_ماناجير_ونفريز_بلان` | `acouchbase.management.search.SearchIndexManager.unfreeze_plan` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير` | `acouchbase.management.views.ViewIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير_أسقط_ديسيجن_دوكومينت` | `acouchbase.management.views.ViewIndexManager.drop_design_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير_بوبليش_ديسيجن_دوكومينت` | `acouchbase.management.views.ViewIndexManager.publish_design_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير_جلب_ديسيجن_دوكومينت` | `acouchbase.management.views.ViewIndexManager.get_design_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير_جلب_كل_ديسيجن_دوكومينتس` | `acouchbase.management.views.ViewIndexManager.get_all_design_documents` | دالة |
+| `اكاوتشباس_ماناجيمينت_عروض_عرض_فهرس_ماناجير_وبسيرت_ديسيجن_دوكومينت` | `acouchbase.management.views.ViewIndexManager.upsert_design_document` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير` | `acouchbase.management.collections.CollectionManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_أسقط_سكوب` | `acouchbase.management.collections.CollectionManager.drop_scope` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_أسقط_كوليكتيون` | `acouchbase.management.collections.CollectionManager.drop_collection` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_إنشاء_سكوب` | `acouchbase.management.collections.CollectionManager.create_scope` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_إنشاء_كوليكتيون` | `acouchbase.management.collections.CollectionManager.create_collection` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_جلب_كل_سكوبيس` | `acouchbase.management.collections.CollectionManager.get_all_scopes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_كوليكتيون_ماناجير_حدّث_كوليكتيون` | `acouchbase.management.collections.CollectionManager.update_collection` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير` | `acouchbase.management.queries.CollectionQueryIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_أسقط_بريماري_فهرس` | `acouchbase.management.queries.CollectionQueryIndexManager.drop_primary_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_أسقط_فهرس` | `acouchbase.management.queries.CollectionQueryIndexManager.drop_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_إنشاء_بريماري_فهرس` | `acouchbase.management.queries.CollectionQueryIndexManager.create_primary_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_إنشاء_فهرس` | `acouchbase.management.queries.CollectionQueryIndexManager.create_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_بويلد_ديفيريد_ينديكسيس` | `acouchbase.management.queries.CollectionQueryIndexManager.build_deferred_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_جلب_كل_ينديكسيس` | `acouchbase.management.queries.CollectionQueryIndexManager.get_all_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كوليكتيون_كويري_فهرس_ماناجير_واتش_ينديكسيس` | `acouchbase.management.queries.CollectionQueryIndexManager.watch_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير` | `acouchbase.management.queries.QueryIndexManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_أسقط_بريماري_فهرس` | `acouchbase.management.queries.QueryIndexManager.drop_primary_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_أسقط_فهرس` | `acouchbase.management.queries.QueryIndexManager.drop_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_إنشاء_بريماري_فهرس` | `acouchbase.management.queries.QueryIndexManager.create_primary_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_إنشاء_فهرس` | `acouchbase.management.queries.QueryIndexManager.create_index` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_بويلد_ديفيريد_ينديكسيس` | `acouchbase.management.queries.QueryIndexManager.build_deferred_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_جلب_كل_ينديكسيس` | `acouchbase.management.queries.QueryIndexManager.get_all_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_كويريس_كويري_فهرس_ماناجير_واتش_ينديكسيس` | `acouchbase.management.queries.QueryIndexManager.watch_indexes` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير` | `acouchbase.management.users.UserManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_أسقط_جمّع` | `acouchbase.management.users.UserManager.drop_group` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_أسقط_وسير` | `acouchbase.management.users.UserManager.drop_user` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_تشانج_باسورد` | `acouchbase.management.users.UserManager.change_password` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_جلب_جمّع` | `acouchbase.management.users.UserManager.get_group` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_جلب_روليس` | `acouchbase.management.users.UserManager.get_roles` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_جلب_كل_جراوبس` | `acouchbase.management.users.UserManager.get_all_groups` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_جلب_كل_وسيرس` | `acouchbase.management.users.UserManager.get_all_users` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_جلب_وسير` | `acouchbase.management.users.UserManager.get_user` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_وبسيرت_جمّع` | `acouchbase.management.users.UserManager.upsert_group` | دالة |
+| `اكاوتشباس_ماناجيمينت_وسيرس_وسير_ماناجير_وبسيرت_وسير` | `acouchbase.management.users.UserManager.upsert_user` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير` | `acouchbase.management.eventing.ScopeEventingFunctionManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_أسقط_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.drop_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_باوس_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.pause_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_جلب_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.get_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_جلب_كل_فونكتيونس` | `acouchbase.management.eventing.ScopeEventingFunctionManager.get_all_functions` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_ديبلوي_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.deploy_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_ريسوم_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.resume_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_فونكتيونس_ستاتوس` | `acouchbase.management.eventing.ScopeEventingFunctionManager.functions_status` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_وبسيرت_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.upsert_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_سكوب_يفينتينج_فونكتيون_ماناجير_ونديبلوي_فونكتيون` | `acouchbase.management.eventing.ScopeEventingFunctionManager.undeploy_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير` | `acouchbase.management.eventing.EventingFunctionManager` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_أسقط_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.drop_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_باوس_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.pause_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_جلب_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.get_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_جلب_كل_فونكتيونس` | `acouchbase.management.eventing.EventingFunctionManager.get_all_functions` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_ديبلوي_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.deploy_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_ريسوم_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.resume_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_فونكتيونس_ستاتوس` | `acouchbase.management.eventing.EventingFunctionManager.functions_status` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_وبسيرت_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.upsert_function` | دالة |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_يفينتينج_فونكتيون_ماناجير_ونديبلوي_فونكتيون` | `acouchbase.management.eventing.EventingFunctionManager.undeploy_function` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_اناليتيكس_نتيجة` | `acouchbase.result.AsyncAnalyticsResult` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_اناليتيكس_نتيجة_روس` | `acouchbase.result.AsyncAnalyticsResult.rows` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_سكان_نتيجة_يتيرابل` | `acouchbase.result.AsyncScanResultIterable` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_سكان_نتيجة_يتيرابل_روس` | `acouchbase.result.AsyncScanResultIterable.rows` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_سيرتش_نتيجة` | `acouchbase.result.AsyncSearchResult` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_سيرتش_نتيجة_روس` | `acouchbase.result.AsyncSearchResult.rows` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_عرض_نتيجة` | `acouchbase.result.AsyncViewResult` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_عرض_نتيجة_روس` | `acouchbase.result.AsyncViewResult.rows` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_كويري_نتيجة` | `acouchbase.result.AsyncQueryResult` | دالة |
+| `اكاوتشباس_نتيجة_اسينك_كويري_نتيجة_روس` | `acouchbase.result.AsyncQueryResult.rows` | دالة |
+| `اكاوتشباس_TYPE_تشيكينج` | `acouchbase.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_اناليتيكس_TYPE_تشيكينج` | `acouchbase.analytics.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_بوكيت_TYPE_تشيكينج` | `acouchbase.bucket.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_بيناري_كوليكتيون_TYPE_تشيكينج` | `acouchbase.binary_collection.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ترانساكتيونس_ترانساكتيونس_TYPE_تشيكينج` | `acouchbase.transactions.transactions.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_خيارات_TYPE_تشيكينج` | `acouchbase.options.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_داتاستروكتوريس_TYPE_تشيكينج` | `acouchbase.datastructures.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_سكوب_TYPE_تشيكينج` | `acouchbase.scope.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_سوبدوكومينت_TYPE_تشيكينج` | `acouchbase.subdocument.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_سيرتش_TYPE_تشيكينج` | `acouchbase.search.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_عروض_TYPE_تشيكينج` | `acouchbase.views.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_كلوستير_TYPE_تشيكينج` | `acouchbase.cluster.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_كوليكتيون_TYPE_تشيكينج` | `acouchbase.collection.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_BYTES` | `acouchbase.constants.FMT_BYTES` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_JSON` | `acouchbase.constants.FMT_JSON` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_UTF8` | `acouchbase.constants.FMT_UTF8` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_بيكل` | `acouchbase.constants.FMT_PICKLE` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_كومون_MASK` | `acouchbase.constants.FMT_COMMON_MASK` | ثابت |
+| `اكاوتشباس_كونستانتس_FMT_ليجاسي_MASK` | `acouchbase.constants.FMT_LEGACY_MASK` | ثابت |
+| `اكاوتشباس_ماناجيمينت_اناليتيكس_TYPE_تشيكينج` | `acouchbase.management.analytics.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_بوكيتس_TYPE_تشيكينج` | `acouchbase.management.buckets.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_سيرتش_TYPE_تشيكينج` | `acouchbase.management.search.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_عروض_TYPE_تشيكينج` | `acouchbase.management.views.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_كوليكتيونس_TYPE_تشيكينج` | `acouchbase.management.collections.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_كويريس_TYPE_تشيكينج` | `acouchbase.management.queries.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_وسيرس_TYPE_تشيكينج` | `acouchbase.management.users.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ماناجيمينت_يفينتينج_TYPE_تشيكينج` | `acouchbase.management.eventing.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_ن_1_قل_TYPE_تشيكينج` | `acouchbase.n1ql.TYPE_CHECKING` | ثابت |
+| `اكاوتشباس_نتيجة_TYPE_تشيكينج` | `acouchbase.result.TYPE_CHECKING` | ثابت |

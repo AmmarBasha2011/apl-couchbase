@@ -1,0 +1,20 @@
+{
+  "name": "couchbase",
+  "package": "couchbase",
+  "version": "1.0.0",
+  "title": "مكتبة couchbase — مكتبة acouchbase للغة APL للغة APL",
+  "description": "مكتبة acouchbase للغة APL. كلمات عربية للغة APL تلف حزمة acouchbase.",
+  "entry": "couchbase_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "couchbase"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "couchbase"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-couchbase"
+}
